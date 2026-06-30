@@ -9,8 +9,7 @@ Performance-driven B.Tech Computer Science & Engineering student specializing in
 <p align="left">
   <!-- Programming Languages -->
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C++
--00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
   
   <!-- Web & Frameworks -->
@@ -29,7 +28,7 @@ Performance-driven B.Tech Computer Science & Engineering student specializing in
 ### ⚡ GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=hetnaik18&show_icons=true&theme=tokyonight&count_private=true" alt="Het's GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=hetnaik18&show_icons=true&theme=tokyonight&count_private=true" alt="Het's GitHub Stats" height="180px" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hetnaik18&theme=tokyonight" alt="Het's Streak Stats" height="180px" />
 </p>
 
