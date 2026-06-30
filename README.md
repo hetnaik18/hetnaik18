@@ -28,9 +28,9 @@ Performance-driven B.Tech Computer Science & Engineering student specializing in
 ### ⚡ GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hetnaik18&layout=compact&theme=tokyonight" alt="Het's Top Languages" height="180px" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hetnaik18&theme=tokyonight" alt="Het's Streak Stats" height="180px" />
 </p>
+
 ---
 
 ### 🛸 Featured Project
