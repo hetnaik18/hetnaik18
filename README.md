@@ -28,10 +28,9 @@ Performance-driven B.Tech Computer Science & Engineering student specializing in
 ### ⚡ GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=hetnaik18&show_icons=true&theme=tokyonight&count_private=true" alt="Het's GitHub Stats" height="180px" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hetnaik18&show_icons=true&theme=tokyonight&count_private=true" alt="Het's GitHub Stats" height="180px" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hetnaik18&theme=tokyonight" alt="Het's Streak Stats" height="180px" />
 </p>
-
 ---
 
 ### 🛸 Featured Project
