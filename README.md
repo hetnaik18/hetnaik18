@@ -1,38 +1,53 @@
-# Hey there! I'm Het Naik 👋
+# Fly-Chuntaro 🐤⚡
 
-Performance-driven B.Tech Computer Science & Engineering student specializing in object-oriented software engineering, system architecture, and game engine mechanics. I love breaking down complex systems, writing clean code, and optimizing workflows.
-
----
-
-### 🚀 Technical Skills
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
-</p>
+A physics-driven 2D Flappy Bird fan project built in Unity and C#, starring **Chuntaro (Ukogi)**—Zenitsu's resilient Kasugai sparrow from *Demon Slayer (Kimetsu no Yaiba)*.
 
 ---
 
-### ⚡ GitHub Stats
+## 📜 Story & Inspiration
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hetnaik18&theme=tokyonight" alt="Het's Streak Stats" height="180px" />
-</p>
+In *Demon Slayer*, Kasugai crows deliver critical operational messages across demon-infested territories. While most Demon Slayers are paired with ominous crows, Zenitsu Agatsuma is assigned Chuntaro—a tiny, determined sparrow doing his absolute best against all odds. 
+
+This project gamifies Chuntaro's hazardous journey as he dodges tall obstacles, navigates tight gaps, and survives dangerous flights to deliver his messages.
 
 ---
 
-### 🛸 Featured Projects
+## 🎮 Gameplay Preview
 
-* 📊 **VitalsProfiler (Mobile Armoury Crate Clone)**: Engineered a native multi-threaded system utility dashboard in Java. Implemented real-time memory pooling math and dynamic Android OS Linux kernel file queries inside a structured background handler loop. Designed a custom tri-profile control deck (Eco, Balanced, Turbo) utilizing interactive system brightness modifiers, wake-lock safety tags, and adaptive runtime UI re-theming.
-* 🛠️ **Java Systems Modification Framework (Forge API)**: Deployed an object-oriented gameplay module inside the Minecraft engine utilizing Deferred Registration design patterns and 3D vector raytracing algorithms (`HitResult`).
+> **Note:** Drag and drop your gameplay `.gif` file directly into this section on GitHub to display your live preview!
+
+![Fly Chuntaro Gameplay Preview](YOUR_GIF_URL_HERE)
+
+---
+
+## 🕹️ Controls
+
+| Action | Input Key | Mechanics |
+| :--- | :--- | :--- |
+| **Flap / Fly** | `Spacebar` | Applies vertical velocity to Rigidbody2D |
+
+---
+
+## ⚙️ Technical Features
+
+* **Procedural Obstacle Generation:** Dynamic pipe spawner instantiating obstacle prefabs with randomized vertical offsets and automated screen-boundary cleanup logic.
+* **Trigger-Based Scoring Architecture:** Decoupled scoring manager utilizing 2D trigger colliders positioned between obstacles to increment score seamlessly upon passage.
+* **Physics Collision & Boundaries:** Precise 2D physics layers and collision handlers managing game-over states upon touching obstacles or flying out of vertical camera bounds.
+* **State Management:** Isolated UI scene reset and game-over state handling with input locks upon player failure.
+
+---
+
+## 🛠️ Tech Stack & Version Control
+
+* **Engine:** Unity 2D
+* **Language:** C#
+* **Source Control:** Git, GitHub Desktop, Git LFS (Large File Storage)
+* **Project Pipeline:** Custom `.gitignore` configured for Unity build artifacts and temporary cache isolation.
+
+---
+
+## 🚀 How to Run Locally
+
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/hetnaik18/Fly-Chuntaro.git](https://github.com/hetnaik18/Fly-Chuntaro.git)
