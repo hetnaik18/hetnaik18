@@ -34,5 +34,5 @@ Performance-driven B.Tech Computer Science & Engineering student specializing in
 ### 🛸 Featured Projects
 
 * 🐤 **[Fly-Chuntaro](https://github.com/hetnaik18/Fly-Chuntaro)**: Developed a physics-driven 2D Flappy Bird fan project in Unity (C#) starring Chuntaro from *Demon Slayer*. Implemented object destruction lifecycles, trigger-based score systems, randomized obstacle spawning math with vertical bounds, and state-managed game over loops.
+* 🛠️ **Java Systems Modification Framework (Forge API)(https://github.com/hetnaik18/StaffOfTribunal)**: Deployed an object-oriented gameplay module inside Minecraft engine utilizing Deferred Registration design patterns and 3D vector raytracing algorithms (`HitResult`).
 * 📊 **VitalsProfiler (Mobile Armoury Crate Clone)**: Engineered a native multi-threaded system utility dashboard in Java. Implemented real-time memory pooling math and dynamic Android OS Linux kernel file queries inside a structured background handler loop. Designed a custom tri-profile control deck (Eco, Balanced, Turbo) utilizing interactive system brightness modifiers, wake-lock safety tags, and adaptive runtime UI re-theming.
-* 🛠️ **Java Systems Modification Framework (Forge API)**: Deployed an object-oriented gameplay module inside Minecraft engine utilizing Deferred Registration design patterns and 3D vector raytracing algorithms (`HitResult`).
