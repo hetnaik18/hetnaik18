@@ -1,7 +1,6 @@
 # Hey, I'm Het Naik 👋
 
-Final-year Computer Science & Engineering student focused on native Android development, backend logic, and software fundamentals. Currently building real-world projects and learning Python.
-
+Cloud & Infrastructure Engineer specializing in AWS architecture, Linux systems, and Python automation to build scalable, high-performance infrastructure.
 ---
 
 ### 🛠️ Languages & Tools
