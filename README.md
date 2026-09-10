@@ -37,8 +37,3 @@ Cloud & Infrastructure Engineer specializing in AWS architecture, Linux systems,
 
 ---
 
-### ⚡ Activity & Stats
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hetnaik18&theme=tokyonight" alt="Het's Streak Stats" height="180px" />
-</p>
