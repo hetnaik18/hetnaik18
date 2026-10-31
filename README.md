@@ -26,9 +26,6 @@ Cloud & Infrastructure Engineer specializing in AWS architecture, Linux systems,
 
 ### 📌 Featured Projects
 
-* 📊 **[VitalsProfiler | Android System Dashboard](https://github.com/hetnaik18/VitalsProfiler)**  
-  Native multi-threaded Android utility app in Java. Reads Linux kernel system metrics via structured background handlers, calculates real-time memory usage, and features customizable performance profiles.
-
 * 🐤 **[Flying Chuntaro | 2D Unity Game](https://github.com/hetnaik18/Fly-Chuntaro)**  
   2D arcade game built in Unity (C#). Includes custom obstacle-spawning logic, physics collisions, score tracking, and clean scene lifecycle state management.
 
